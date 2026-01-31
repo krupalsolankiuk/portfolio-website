@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Krupal Solanki - Full Stack Web Developer Portfolio">
+    <meta name="author" content="Krupal Solanki">
+    <title>Krupal Solanki | Full Stack Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo"><span class="logo-text">KS</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="krupal cv_.pdf" class="nav-btn" target="_blank" download>📄 Download CV</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-title">Krupal Solanki</h1>
+                <h2 class="hero-subtitle"><span class="typing-text" id="typing-text"></span><span class="cursor">|</span></h2>
+                <p class="hero-description">Enthusiastic web developer with hands-on experience in web-application development, demonstrating adaptability and a strong foundation in coding and algorithms.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-block">
+                    <pre><code><span class="code-keyword">const</span> developer = {
+  name: <span class="code-string">"Krupal"</span>,
+  skills: [<span class="code-string">"Next.js"</span>, <span class="code-string">"React"</span>],
+  passion: <span class="code-string">"Building"</span>
+};</code></pre>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator"><div class="mouse"><div class="wheel"></div></div><p>Scroll Down</p></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About <span class="highlight">Me</span></h2>
+            <div class="about-content">
+                <div class="about-info">
+                    <div class="about-text">
+                        <p>I'm a passionate <strong>Full Stack Web Developer</strong> with a Bachelor's degree in Computer Application from Swami Sahjanand College of Computer Science (MKBU University, 2021-2024).</p>
+                        <p>With over <strong>500+ hours</strong> of coding experience, I've developed clones of popular websites and real-world applications. I specialize in modern web technologies and love creating dynamic, user-friendly experiences.</p>
+                        <p>Currently based in London, I'm eager to contribute my skills to innovative projects and continue growing as a developer.</p>
+                    </div>
+                    <div class="about-cards">
+                        <div class="info-card"><div class="info-icon">🎓</div><h4>Education</h4><p>B.C.A from MKBU</p><span>2021 - 2024</span></div>
+                        <div class="info-card"><div class="info-icon">💻</div><h4>Experience</h4><p>500+ Hours Coding</p><span>Project Based</span></div>
+                        <div class="info-card"><div class="info-icon">📍</div><h4>Location</h4><p>London, UK</p><span>HA9 7EW</span></div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item"><span class="stat-number" data-count="4">0</span><span class="stat-label">Projects</span></div>
+                    <div class="stat-item"><span class="stat-number" data-count="500">0</span><span class="stat-plus">+</span><span class="stat-label">Hours Coding</span></div>
+                    <div class="stat-item"><span class="stat-number" data-count="8">0</span><span class="stat-plus">+</span><span class="stat-label">Technologies</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+            <div class="skills-container">
+                <div class="skills-category">
+                    <h3 class="category-title"><span class="category-icon">⚡</span> Programming Languages</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item"><div class="skill-info"><span class="skill-name">JavaScript</span><span class="skill-percentage">90%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div></div>
+                        <div class="skill-item"><div class="skill-info"><span class="skill-name">C/C++ (Basic)</span><span class="skill-percentage">60%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="60"></div></div></div>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3 class="category-title"><span class="category-icon">🛠️</span> Technical Skills</h3>
+                    <div class="tech-skills">
+                        <div class="tech-card"><div class="tech-icon">⚛️</div><h4>Next.js</h4><p>Frontend & Backend</p></div>
+                        <div class="tech-card"><div class="tech-icon">⚛️</div><h4>React.js</h4><p>UI Development</p></div>
+                        <div class="tech-card"><div class="tech-icon">🟢</div><h4>Node/Express</h4><p>Backend API</p></div>
+                        <div class="tech-card"><div class="tech-icon">🍃</div><h4>MongoDB</h4><p>Database</p></div>
+                        <div class="tech-card"><div class="tech-icon">🔥</div><h4>Firebase</h4><p>BaaS</p></div>
+                        <div class="tech-card"><div class="tech-icon">🐙</div><h4>Git & GitHub</h4><p>Version Control</p></div>
+                        <div class="tech-card"><div class="tech-icon">🅱️</div><h4>Bootstrap</h4><p>CSS Framework</p></div>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3 class="category-title"><span class="category-icon">🎯</span> Soft Skills</h3>
+                    <div class="soft-skills">
+                        <span class="soft-skill-tag">Team Collaboration</span>
+                        <span class="soft-skill-tag">Problem Solving</span>
+                        <span class="soft-skill-tag">Quick Learner</span>
+                        <span class="soft-skill-tag">Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+            <p class="section-subtitle">Here are some of my recent work and projects</p>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image"><div class="project-overlay"><a href="https://github.com/krupal-solanki/DicordWorld" target="_blank" class="project-link">View Code →</a></div><div class="project-icon">💬</div></div>
+                    <div class="project-content"><h3 class="project-title">Discord Server Clone</h3><p class="project-description">A Discord clone frontend built with Next.js featuring servers, channels, member management, and multimedia streaming. Uses Prisma for database management.</p><div class="project-tech"><span class="tech-tag">Next.js</span><span class="tech-tag">Prisma</span><span class="tech-tag">CockroachDB</span></div></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"><div class="project-overlay"><a href="#" class="project-link">View Project →</a></div><div class="project-icon">🌱</div></div>
+                    <div class="project-content"><h3 class="project-title">Fertilizer Stock Management</h3><p class="project-description">A real-time fertilizer stock management system for efficient inventory handling, timely restocking, and monitoring. Built with Next.js and MongoDB.</p><div class="project-tech"><span class="tech-tag">Next.js</span><span class="tech-tag">MongoDB</span><span class="tech-tag">Real-time</span></div></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"><div class="project-overlay"><a href="#" class="project-link">View Project →</a></div><div class="project-icon">📈</div></div>
+                    <div class="project-content"><h3 class="project-title">Cryptocurrency Tracker</h3><p class="project-description">A dynamic cryptocurrency tracker using React.js with live API data displaying real-time updates on prices and graphs.</p><div class="project-tech"><span class="tech-tag">React.js</span><span class="tech-tag">API</span><span class="tech-tag">Charts</span></div></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"><div class="project-overlay"><a href="#" class="project-link">View Project →</a></div><div class="project-icon">🍔</div></div>
+                    <div class="project-content"><h3 class="project-title">Zomato Clone</h3><p class="project-description">A Zomato clone frontend built with React.js mirroring the popular food delivery platform with responsive design.</p><div class="project-tech"><span class="tech-tag">React.js</span><span class="tech-tag">Responsive</span><span class="tech-tag">API</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+            <p class="section-subtitle">Feel free to reach out for collaborations or just a friendly hello</p>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-card"><div class="contact-icon">📧</div><h4>Email</h4><p>krupalsolankiuk@gmail.com</p></div>
+                    <div class="contact-card"><div class="contact-icon">📱</div><h4>Phone</h4><p>+44 7436506130</p></div>
+                    <div class="contact-card"><div class="contact-icon">📍</div><h4>Location</h4><p>111 Lonsdale Avenue, HA9 7EW, London</p></div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" placeholder="John Doe" required><span class="error-message" id="name-error"></span></div>
+                    <div class="form-group"><label for="email">Your Email</label><input type="email" id="email" name="email" placeholder="john@example.com" required><span class="error-message" id="email-error"></span></div>
+                    <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="Project Inquiry" required><span class="error-message" id="subject-error"></span></div>
+                    <div class="form-group"><label for="message">Your Message</label><textarea id="message" name="message" rows="5" placeholder="Hello, I'd like to discuss..." required></textarea><span class="error-message" id="message-error"></span></div>
+                    <button type="submit" class="btn btn-primary btn-submit">Send Message ✉️</button>
+                    <div class="form-success" id="form-success">✅ Message sent successfully!</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo"><span class="logo-text">KS</span><p>Full Stack Web Developer</p></div>
+                <div class="footer-links"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+                <div class="footer-social">
+                    <a href="https://github.com/krupal-solanki" target="_blank" class="social-link">GitHub</a>
+                    <a href="mailto:krupalsolankiuk@gmail.com" class="social-link">Email</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>© 2024 Krupal Solanki. All rights reserved.</p></div>
+        </div>
+        <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
